@@ -17,3 +17,10 @@ Material reproducible del artículo «Asignación multietapa contra la deuda té
 2. Ejecuta todas las celdas de `simulacion_td_bellman.ipynb`. La semilla está fijada una sola vez (20261130).
 3. La corrida completa tarda unos 10 minutos. Si falla alguna verificación del *solver*, se detiene con un error.
 4. Al ejecutarlo fuera del repositorio de la tesis, las figuras y las tablas se escriben en `figures/` y `tables/`, junto al *notebook*. Ahí se escribe también una copia regenerada de `resultados.json`.
+
+## Licencias
+
+- **Código:** las celdas de código de `simulacion_td_bellman.ipynb` se distribuyen bajo la licencia MIT; ver [`LICENSE`](LICENSE).
+- **Datos:** `resultados.json`, las salidas del *notebook* (figuras y tablas) y los datos simulados se distribuyen bajo [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); ver [`LICENSE-DATA.txt`](LICENSE-DATA.txt).
+
+Para citar este material, usa el artículo: A. Aldas-Alarcon, «Asignación multietapa contra la deuda técnica de IA en IES: programación dinámica y especificación previa», Escuela Politécnica Nacional, 2026.
